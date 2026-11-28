@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bj36nj6w28fqr"]
+
+[ext_resource type="PackedScene" uid="uid://bim1ia7p6bpdk" path="res://src/entities/note_reader/note_reader.tscn" id="1_xs86t"]
+[ext_resource type="PackedScene" uid="uid://4ysf41x7cvdx" path="res://src/ui/hud/hud.tscn" id="2_rupwf"]
+[ext_resource type="PackedScene" uid="uid://uaq062mn5qwu" path="res://src/entities/player/player.tscn" id="3_u7kx2"]
+[ext_resource type="AudioStream" uid="uid://30ha0nqpqusw" path="res://assets/music/background_ambience.wav" id="4_m10i6"]
+
+[node name="Game" type="Node2D" unique_id=506858452]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=972138686]
+visible = false
+color = Color(0.11735486, 0.11735479, 0.11735483, 1)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1562973465]
+visible = false
+custom_minimum_size = Vector2(200, 100)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1008.0
+offset_top = -489.0
+offset_right = 683.0
+offset_bottom = 327.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.1319848, 0.1319848, 0.1319848, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=767936315]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1144.0
+offset_top = -865.0
+offset_right = 4096.2266
+offset_bottom = 2719.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+metadata/_edit_use_anchors_ = true
+
+[node name="NoteReader" parent="." unique_id=497620613 groups=["note_reader"] instance=ExtResource("1_xs86t")]
+
+[node name="HUD" parent="." unique_id=1309151563 instance=ExtResource("2_rupwf")]
+
+[node name="Player" parent="." unique_id=832521055 instance=ExtResource("3_u7kx2")]
+position = Vector2(-777, -189)
+
+[node name="AudioAmbience" type="AudioStreamPlayer2D" parent="." unique_id=649882801]
+stream = ExtResource("4_m10i6")
+autoplay = true
+bus = &"SFX"
+
+[node name="MapCollision" type="StaticBody2D" parent="." unique_id=932740042]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapCollision" unique_id=856288513]
+
+[connection signal="finished" from="AudioAmbience" to="AudioAmbience" method="play"]

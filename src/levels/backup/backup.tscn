@@ -1,18 +1,19 @@
-[gd_scene format=3 uid="uid://bkwx3muchu6uh"]
+[gd_scene format=3 uid="uid://c5hnqsv3n20ti"]
 
-[ext_resource type="Texture2D" uid="uid://dbso251lxnf00" path="res://assets/sprites/background/completeMap.png" id="1_7jp6f"]
-[ext_resource type="PackedScene" uid="uid://uaq062mn5qwu" path="res://src/entities/player/player.tscn" id="1_jg2ha"]
-[ext_resource type="PackedScene" uid="uid://ce6ofoyq22v1e" path="res://src/entities/note/note.tscn" id="3_dveq7"]
-[ext_resource type="PackedScene" uid="uid://bim1ia7p6bpdk" path="res://src/entities/note_reader/note_reader.tscn" id="4_8maqd"]
-[ext_resource type="PackedScene" uid="uid://4ysf41x7cvdx" path="res://src/ui/hud/hud.tscn" id="4_rso20"]
-[ext_resource type="PackedScene" uid="uid://bcyw5je2cgm38" path="res://src/entities/battery/battery.tscn" id="6_7jp6f"]
-[ext_resource type="AudioStream" uid="uid://30ha0nqpqusw" path="res://assets/music/background_ambience.wav" id="7_7jp6f"]
+[ext_resource type="Texture2D" uid="uid://dbso251lxnf00" path="res://assets/sprites/background/completeMap.png" id="1_exgaj"]
+[ext_resource type="PackedScene" uid="uid://bim1ia7p6bpdk" path="res://src/entities/note_reader/note_reader.tscn" id="2_dh2jp"]
+[ext_resource type="PackedScene" uid="uid://4ysf41x7cvdx" path="res://src/ui/hud/hud.tscn" id="3_2bi7y"]
+[ext_resource type="PackedScene" uid="uid://ce6ofoyq22v1e" path="res://src/entities/note/note.tscn" id="4_tjb0f"]
+[ext_resource type="PackedScene" uid="uid://bcyw5je2cgm38" path="res://src/entities/battery/battery.tscn" id="5_bqagc"]
+[ext_resource type="PackedScene" uid="uid://uaq062mn5qwu" path="res://src/entities/player/player.tscn" id="6_n443c"]
+[ext_resource type="AudioStream" uid="uid://30ha0nqpqusw" path="res://assets/music/background_ambience.wav" id="7_qdhqr"]
 
 [sub_resource type="TileSet" id="TileSet_0a554"]
 
 [node name="Game" type="Node2D" unique_id=506858452]
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=972138686]
+visible = false
 color = Color(0.11735486, 0.11735479, 0.11735483, 1)
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1562973465]
@@ -27,6 +28,7 @@ offset_bottom = 327.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.1319848, 0.1319848, 0.1319848, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=767936315]
 anchors_preset = 8
@@ -41,34 +43,35 @@ offset_bottom = 2719.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.5, 0.5)
-texture = ExtResource("1_7jp6f")
+texture = ExtResource("1_exgaj")
+metadata/_edit_use_anchors_ = true
 
-[node name="NoteReader" parent="." unique_id=497620613 groups=["note_reader"] instance=ExtResource("4_8maqd")]
+[node name="NoteReader" parent="." unique_id=497620613 groups=["note_reader"] instance=ExtResource("2_dh2jp")]
 
-[node name="HUD" parent="." unique_id=1309151563 instance=ExtResource("4_rso20")]
+[node name="HUD" parent="." unique_id=1309151563 instance=ExtResource("3_2bi7y")]
 
-[node name="Note" parent="." unique_id=297523832 instance=ExtResource("3_dveq7")]
+[node name="Note" parent="." unique_id=297523832 instance=ExtResource("4_tjb0f")]
 position = Vector2(234, 140)
 
-[node name="Note2" parent="." unique_id=1383733188 instance=ExtResource("3_dveq7")]
+[node name="Note2" parent="." unique_id=1383733188 instance=ExtResource("4_tjb0f")]
 position = Vector2(276, 139)
 note_id = "NOTE_02"
 
-[node name="Baterry" parent="." unique_id=1383085797 instance=ExtResource("6_7jp6f")]
+[node name="Baterry" parent="." unique_id=1383085797 instance=ExtResource("5_bqagc")]
 position = Vector2(457, 171)
 
-[node name="Baterry2" parent="." unique_id=2030033887 instance=ExtResource("6_7jp6f")]
+[node name="Baterry2" parent="." unique_id=2030033887 instance=ExtResource("5_bqagc")]
 position = Vector2(382, 70)
 
-[node name="Baterry3" parent="." unique_id=653621414 instance=ExtResource("6_7jp6f")]
+[node name="Baterry3" parent="." unique_id=653621414 instance=ExtResource("5_bqagc")]
 position = Vector2(267, 77)
 
-[node name="Player" parent="." unique_id=832521055 instance=ExtResource("1_jg2ha")]
+[node name="Player" parent="." unique_id=832521055 instance=ExtResource("6_n443c")]
 position = Vector2(-777, -189)
 scale = Vector2(0.9, 0.9)
 
 [node name="AudioAmbience" type="AudioStreamPlayer2D" parent="." unique_id=649882801]
-stream = ExtResource("7_7jp6f")
+stream = ExtResource("7_qdhqr")
 autoplay = true
 bus = &"SFX"
 

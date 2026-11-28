@@ -14,7 +14,7 @@ script = ExtResource("1_1vrut")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2131324657]
 light_mask = 2
 position = Vector2(9.536743e-07, 3.8146973e-06)
-scale = Vector2(0.0116580585, 0.011658058)
+scale = Vector2(0.02, 0.02)
 texture = ExtResource("1_3facj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1861713536]
@@ -32,3 +32,4 @@ theme_override_font_sizes/font_size = 4
 text = "KEY_READ"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true

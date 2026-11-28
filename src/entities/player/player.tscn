@@ -130,6 +130,7 @@ offset_bottom = 105.0
 color = Color(0.105882354, 0.29411766, 0.8235294, 1)
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1739620854]
+z_index = 1
 position = Vector2(9.536743e-07, 1.9073486e-06)
 rotation = -1.5707964
 scale = Vector2(0.15517738, 0.1551774)

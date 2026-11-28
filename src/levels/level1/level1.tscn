@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://byn5a5kska5j1"]
+
+[ext_resource type="Script" uid="uid://dcpali2601e5t" path="res://src/levels/level1/level_1.gd" id="1_mlv0t"]
+[ext_resource type="Texture2D" uid="uid://bxky2nwh60701" path="res://assets/sprites/maps/map1.jpeg" id="2_rgvrm"]
+[ext_resource type="PackedScene" uid="uid://4ysf41x7cvdx" path="res://src/ui/hud/hud.tscn" id="3_7ll4g"]
+[ext_resource type="PackedScene" uid="uid://uaq062mn5qwu" path="res://src/entities/player/player.tscn" id="4_wx6lo"]
+[ext_resource type="PackedScene" uid="uid://dqg7v3n80ps3i" path="res://src/entities/interactable_item/interactable_item.tscn" id="5_7vgol"]
+[ext_resource type="Texture2D" uid="uid://dtq0vlx34b15m" path="res://assets/sprites/objects/smartphone.png" id="6_5xes0"]
+[ext_resource type="Texture2D" uid="uid://c3nhwv4f77w6g" path="res://assets/sprites/objects/letter.png" id="7_4bv6s"]
+[ext_resource type="Texture2D" uid="uid://c1brhhu3cts2w" path="res://assets/sprites/objects/newspaper.png" id="7_7ll4g"]
+[ext_resource type="AudioStream" uid="uid://bc8rry6fonrqn" path="res://assets/music/rain.wav" id="8_mlv0t"]
+[ext_resource type="Texture2D" uid="uid://bj1s0dme55tjj" path="res://assets/sprites/objects/photo.png" id="8_rgvrm"]
+[ext_resource type="PackedScene" uid="uid://cmsvlnce0jq5c" path="res://src/entities/interactable_door/interactable_door.tscn" id="9_237ai"]
+[ext_resource type="AudioStream" uid="uid://bqs3sotb7w6th" path="res://assets/sfx/door/Purchase.wav" id="11_7ll4g"]
+
+[node name="Game" type="Node2D" unique_id=506858452]
+script = ExtResource("1_mlv0t")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=972138686]
+visible = false
+color = Color(0.11735486, 0.11735479, 0.11735483, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=767936315]
+custom_minimum_size = Vector2(200, 200)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1683.2611
+offset_bottom = 1158.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_rgvrm")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="HUD" parent="." unique_id=1309151563 instance=ExtResource("3_7ll4g")]
+
+[node name="Objects" type="Node" parent="." unique_id=456737538]
+
+[node name="SmartphoneObject" parent="Objects" unique_id=1180824139 instance=ExtResource("5_7vgol")]
+position = Vector2(334, 264)
+item_image = ExtResource("6_5xes0")
+item_text_key = "KEY_OBJ_SMARTPHONE"
+
+[node name="LetterObject" parent="Objects" unique_id=1624322958 instance=ExtResource("5_7vgol")]
+position = Vector2(597, 280)
+world_texture = ExtResource("7_4bv6s")
+item_image = ExtResource("7_4bv6s")
+item_text_key = "KEY_OBJ_LETTER"
+
+[node name="NewspaperObject" parent="Objects" unique_id=1671315679 instance=ExtResource("5_7vgol")]
+position = Vector2(510, 105)
+world_texture = ExtResource("7_7ll4g")
+item_image = ExtResource("7_7ll4g")
+item_text_key = "KEY_OBJ_NEWSPAPPER"
+
+[node name="PhotoObject" parent="Objects" unique_id=2046617286 instance=ExtResource("5_7vgol")]
+position = Vector2(510, 490)
+world_texture = ExtResource("8_rgvrm")
+item_image = ExtResource("8_rgvrm")
+item_text_key = "KEY_OBJ_PHOTO"
+
+[node name="AudioAmbience" type="AudioStreamPlayer2D" parent="." unique_id=649882801]
+stream = ExtResource("8_mlv0t")
+autoplay = true
+bus = &"SFX"
+
+[node name="MapCollision" type="StaticBody2D" parent="." unique_id=932740042]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapCollision" unique_id=856288513]
+
+[node name="IteractiveDoor" parent="." unique_id=1769571218 instance=ExtResource("9_237ai")]
+position = Vector2(680, 81)
+title_key = "KEY_DOOR_LV1_TITLE"
+wrong_word_key = "INPUT_DOOR_LV1_TIP"
+success_sound = ExtResource("11_7ll4g")
+next_scene_path = "uid://bj36nj6w28fqr"
+wait_for_sound = true
+
+[node name="Player" parent="." unique_id=832521055 instance=ExtResource("4_wx6lo")]
+position = Vector2(231, 394)
+
+[connection signal="finished" from="AudioAmbience" to="AudioAmbience" method="play"]

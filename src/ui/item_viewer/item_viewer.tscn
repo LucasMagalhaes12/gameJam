@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://cvhumbadbdndv"]
+
+[ext_resource type="Script" uid="uid://b78ynmy6g7oov" path="res://src/ui/item_viewer/item_viewer.gd" id="1_2nvfd"]
+[ext_resource type="AudioStream" uid="uid://nxshed44m8nw" path="res://assets/sfx/items/pick.wav" id="3_2bb2b"]
+
+[sub_resource type="Animation" id="Animation_30duq"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_wp6ul"]
+resource_name = "breath_label"
+length = 3.0000000000000004
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CloseHint:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_oabln"]
+_data = {
+&"RESET": SubResource("Animation_30duq"),
+&"breath_label": SubResource("Animation_wp6ul")
+}
+
+[node name="ItemViewer" type="CanvasLayer" unique_id=731844697]
+layer = 10
+script = ExtResource("1_2nvfd")
+
+[node name="DarkOverlay" type="ColorRect" parent="." unique_id=1029922237]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="DarkOverlay" unique_id=1083508864]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="DarkOverlay/CenterContainer" unique_id=82710926]
+custom_minimum_size = Vector2(274.595, 138.83)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="DarkOverlay/CenterContainer/PanelContainer" unique_id=1355798214]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="DarkOverlay/CenterContainer/PanelContainer/MarginContainer" unique_id=1981067746]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="ItemImage" type="TextureRect" parent="DarkOverlay/CenterContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=1129108066]
+custom_minimum_size = Vector2(100, 0)
+custom_maximum_size = Vector2(100, -1)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ItemText" type="RichTextLabel" parent="DarkOverlay/CenterContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=2059388476]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/normal_font_size = 6
+theme_override_font_sizes/bold_font_size = 16
+bbcode_enabled = true
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=995603514]
+libraries/ = SubResource("AnimationLibrary_oabln")
+autoplay = &"breath_label"
+
+[node name="CloseHint" type="Label" parent="." unique_id=1215607576]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -16.0
+offset_right = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 0)
+theme_override_font_sizes/font_size = 6
+text = "NOTE_CLOSE_HINT"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=951420158]
+stream = ExtResource("3_2bb2b")
+autoplay = true

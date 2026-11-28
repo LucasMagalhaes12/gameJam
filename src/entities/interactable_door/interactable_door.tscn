@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cmsvlnce0jq5c"]
+
+[ext_resource type="Script" uid="uid://dstfr7hqads0s" path="res://src/entities/interactable_door/interactable_door.gd" id="1_ld11e"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ab552"]
+radius = 20.0
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ckqm2"]
+
+[node name="Door" type="Area2D" unique_id=1769571218]
+script = ExtResource("1_ld11e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=397484904]
+shape = SubResource("CircleShape2D_ab552")
+
+[node name="PromptLabel" type="Label" parent="." unique_id=682869663]
+z_index = 10
+material = SubResource("CanvasItemMaterial_ckqm2")
+offset_left = -14.0
+offset_top = -14.0
+offset_right = 14.0
+offset_bottom = -7.0
+offset_transform_enabled = true
+theme_override_font_sizes/font_size = 4
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true

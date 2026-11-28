@@ -27,7 +27,7 @@ KEY_SLOT_EMPTY2,Empty Slot,Slot Vazio
 KEY_SLOT_SAVED,Saved Slot,Slot Salvo
 KEY_DELETE,Delete,Excluir
 ,,
-KEY_READ,[ E ] Read Note,[ E ] Ler Nota
+KEY_READ,,[ E ] Ler Nota
 NOTE_CLOSE_HINT,[E] or [ESC] to close,[E] ou [ESC] para fechar
 NOTE_01_TITLE,I am lost,Eu estou perdido
 NOTE_01_CONTENT,"Nov, 23. i am search food in the deep forest but…","23, nov. Eu estou procurando por comida…"
@@ -41,3 +41,26 @@ KEY_GAME_OVER,GAME OVER,FIM DE JOGO
 KEY_GAME_OVER_REASON,Your mind succumbed to the darkness.,Sua mente sucumbiu à escuridão.
 KEY_RETRY,Try Again,Tentar Novamente
 KEY_MAIN_MENU,Main Menu,Menu Principal
+,,
+,,
+,,
+,,
+,,
+KEY_DOOR_INTERACT,,[ E ] Abrir Porta
+INPUT_WORD_PLACEHOLDER,,Digite a palavra passe
+KEY_DOOR_LV1_TITLE,,Qual o seu pecado?
+INPUT_DOOR_LV1_TIP,,O que você fez?
+,,
+KEY_PROMPT_INTERACT,[ E ] Take,[ E ] Pegar
+,,
+KEY_OBJ_SMARTPHONE,,"Que estranho... 14 de outubro de 2021. Por que um celular com a tela trincada estaria jogado num lugar escuro como este? Essas mensagens... o jeito que foram escritas me dá um aperto no peito, como se eu conhecesse exatamente essa sensação. Mas não faz sentido. Parece só uma discussão que saiu do controle... ela estava exagerando nas reações. Às vezes, quando alguém está desesperado para não perder quem ama, acaba dizendo coisas no calor do momento."
+KEY_OBJ_LETTER,,"Deixei minha cópia das chaves em cima da mesa.
+Eu tentei conversar com você várias vezes nas últimas semanas, mas toda tentativa termina comigo pedindo desculpas por coisas que eu nem fiz. Eu não aguento mais ter que justificar cada minuto do meu dia, cada mensagem no meu celular ou cada pessoa com quem eu converso.
+Você diz que isso é cuidado, que é porque me ama demais, mas eu me sinto sufocada e vigiada o tempo inteiro. Isso não é amor — é controle. Eu tenho medo de como você reage quando algo sai do seu plano.
+Por favor, respeite a minha decisão e não me procure mais. Eu preciso seguir a minha vida em paz."
+KEY_OBJ_NEWSPAPPER,,"JOVEM MORRE APÓS QUEDA ACIDENTAL DO TERRAÇO DE EDIFÍCIO
+Ocorrência foi registrada na noite de quinta-feira (14); polícia trata o caso como fatalidade.
+Uma mulher de 26 anos morreu na noite da última quinta-feira (14) após cair do terraço de um edifício residencial. Equipes de resgate chegaram a ser acionadas por moradores, mas a vítima não resistiu aos ferimentos.
+De acordo com o depoimento do ex-namorado da vítima, única testemunha presente no local no momento do ocorrido, os dois haviam se encontrado para conversar sobre o fim recente do relacionamento. Segundo o relato prestado às autoridades, a jovem ficou bastante alterada durante o diálogo, aproximou-se da mureta de proteção e acabou perdendo o equilíbrio sozinha.
+A perícia inicial não identificou sinais de luta corporal no terraço, e o caso foi registrado preliminarmente como morte acidental."
+KEY_OBJ_PHOTO,,"Ela nem esperou direito... Olha esse sorriso. Como alguém consegue virar a página desse jeito tão rápido, como se o que a gente viveu nunca tivesse existido? Talvez ela tenha provocado tudo isso desde o começo, só para me ver perder o chão."
