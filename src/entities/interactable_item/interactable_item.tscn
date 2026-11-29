@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dfd76m4cbh4j7" path="res://src/entities/interactable_item/interactable_item.gd" id="1_riab0"]
 [ext_resource type="Texture2D" uid="uid://dtq0vlx34b15m" path="res://assets/sprites/objects/smartphone.png" id="2_r3mdk"]
+[ext_resource type="PackedScene" uid="uid://bmhhun2q8ejpj" path="res://src/ui/pulsing_circle/pulsing_circle.tscn" id="3_j084v"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ucufk"]
 
@@ -37,3 +38,8 @@ theme_override_font_sizes/font_size = 4
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="PulsingCircle" parent="." unique_id=1540481137 instance=ExtResource("3_j084v")]
+circle_color = Color(1, 1, 0.21960784, 0.5411765)
+base_radius = 2.0
+pulse_amplitude = 0.5

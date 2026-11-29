@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://de1c8xb063io1"]
+
+[ext_resource type="Script" uid="uid://dwvue4k7lq2rl" path="res://src/levels/level4/level_4.gd" id="1_n6gbk"]
+[ext_resource type="Texture2D" uid="uid://c7f6gfytbou3d" path="res://assets/sprites/maps/map4.jpeg" id="2_esd1e"]
+[ext_resource type="PackedScene" uid="uid://4ysf41x7cvdx" path="res://src/ui/hud/hud.tscn" id="4_q5ge7"]
+[ext_resource type="Texture2D" uid="uid://86bconebyv" path="res://assets/sprites/objects/ring.png" id="5_3q3hl"]
+[ext_resource type="PackedScene" uid="uid://dqg7v3n80ps3i" path="res://src/entities/interactable_item/interactable_item.tscn" id="5_iy38p"]
+[ext_resource type="Texture2D" uid="uid://dim1ld3mrn16m" path="res://assets/sprites/objects/diary.png" id="6_goydy"]
+[ext_resource type="Texture2D" uid="uid://bjcrb587p4m" path="res://assets/sprites/objects/report.png" id="7_wfafr"]
+[ext_resource type="Texture2D" uid="uid://brimy0d1mk5mq" path="res://assets/sprites/objects/sonifer.png" id="8_6kb1l"]
+[ext_resource type="AudioStream" uid="uid://cyiat4tlwmduj" path="res://assets/music/fire.wav" id="9_3q3hl"]
+[ext_resource type="PackedScene" uid="uid://uaq062mn5qwu" path="res://src/entities/player/player.tscn" id="9_8ldp0"]
+[ext_resource type="PackedScene" uid="uid://cmsvlnce0jq5c" path="res://src/entities/interactable_door/interactable_door.tscn" id="11_ayy3o"]
+[ext_resource type="AudioStream" uid="uid://bqs3sotb7w6th" path="res://assets/sfx/door/Purchase.wav" id="12_wfafr"]
+
+[node name="Game" type="Node2D" unique_id=506858452]
+script = ExtResource("1_n6gbk")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=972138686]
+color = Color(0.11735486, 0.11735479, 0.11735483, 1)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1562973465]
+visible = false
+custom_minimum_size = Vector2(200, 100)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1008.0
+offset_top = -489.0
+offset_right = 683.0
+offset_bottom = 327.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.1319848, 0.1319848, 0.1319848, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=767936315]
+custom_minimum_size = Vector2(200, 200)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1894.629
+offset_bottom = 820.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_esd1e")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HUD" parent="." unique_id=1309151563 instance=ExtResource("4_q5ge7")]
+
+[node name="Objects" type="Node" parent="." unique_id=1428322678]
+
+[node name="RingObject" parent="Objects" unique_id=1180824139 instance=ExtResource("5_iy38p")]
+position = Vector2(159, 185)
+world_texture = ExtResource("5_3q3hl")
+item_image = ExtResource("5_3q3hl")
+item_text_key = "KEY_OBJ_RING"
+
+[node name="DiaryObject" parent="Objects" unique_id=1351618225 instance=ExtResource("5_iy38p")]
+position = Vector2(366, 317)
+world_texture = ExtResource("6_goydy")
+item_image = ExtResource("6_goydy")
+item_text_key = "KEY_OBJ_DIARY"
+
+[node name="ReportObject" parent="Objects" unique_id=429845524 instance=ExtResource("5_iy38p")]
+position = Vector2(647, 310)
+world_texture = ExtResource("7_wfafr")
+item_image = ExtResource("7_wfafr")
+item_text_key = "KEY_OBJ_REPORT"
+
+[node name="SoniferObject" parent="Objects" unique_id=2090059457 instance=ExtResource("5_iy38p")]
+position = Vector2(633, 178)
+world_texture = ExtResource("8_6kb1l")
+item_image = ExtResource("8_6kb1l")
+item_text_key = "KEY_OBJ_SONIFER"
+
+[node name="Player" parent="." unique_id=832521055 instance=ExtResource("9_8ldp0")]
+position = Vector2(122, 318)
+
+[node name="AudioAmbience" type="AudioStreamPlayer2D" parent="." unique_id=649882801]
+stream = ExtResource("9_3q3hl")
+autoplay = true
+bus = &"Music"
+
+[node name="MapCollision" type="StaticBody2D" parent="." unique_id=932740042]
+visible = false
+position = Vector2(0.7, -8.385)
+scale = Vector2(1.21, 1.21)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="MapCollision" unique_id=1216468880]
+build_mode = 1
+polygon = PackedVector2Array(61.499996, 59.504128, 91.25206, 59.50413, 87.94627, 150.41321, 147.45041, 149.58676, 149.1033, 85.12396, 181.3347, 84.297516, 195.4836, 83.42052, 196.11569, 144.11983, 213.47107, 159.8223, 215.05388, 144.64925, 233.40082, 146.28099, 230.09503, 98.3471, 213.5661, 96.69421, 214.39255, 61.983467, 306.95453, 60.330574, 586.29333, 52.89256, 582.98755, 76.03305, 580.24316, 91.39392, 580.50824, 109.090904, 483.81403, 109.91735, 476.376, 140.49586, 493.73138, 142.14876, 492.90494, 150.41321, 544.971, 152.0661, 559.0206, 151.23965, 573.0702, 161.98346, 586.29333, 159.50412, 588.7727, 185.95041, 567.2851, 192.56197, 567.2851, 214.87602, 563.9793, 215.70247, 559.84705, 214.87602, 554.06195, 216.52892, 544.1446, 233.05783, 586.29333, 233.05783, 587.1198, 306.61154, 557.36774, 307.438, 555.71484, 294.21487, 515.21893, 294.21487, 513.5661, 305.7851, 487.94626, 308.26443, 487.94626, 253.719, 517.6983, 251.23965, 517.6983, 234.71072, 523.4834, 220.66115, 522.0515, 206.61154, 487.94626, 206.61156, 474.7231, 228.09917, 460.67355, 255.37189, 461.5, 283.47107, 475.54956, 286.77686, 474.7231, 307.438, 253.23552, 309.09088, 253.23552, 275.2066, 251.58263, 215.70247, 257.36777, 280.99173, 287.11984, 307.438, 293.7314, 298.34708, 274.72314, 279.33884, 264.8058, 279.33884, 263.1529, 259.50412, 268.11157, 255.37189, 271.41736, 258.67767, 297.0372, 240.49585, 295.48767, 235.25302, 302.8223, 229.75206, 422.657, 230.5785, 401.99585, 212.39668, 406.12808, 193.38841, 338.3595, 192.56197, 339.18594, 146.28099, 309.43387, 136.36363, 298.69006, 122.31404, 297.86365, 139.66942, 283.81406, 139.66942, 283.81406, 213.22313, 246.62395, 213.22313, 232.57437, 241.3223, 211.08676, 241.3223, 213.5661, 189.2562, 196.11569, 175.52478, 194.55783, 215.70247, 171.41734, 215.70247, 180.50826, 233.05783, 182.16116, 219.78893, 182.16115, 306.61154, 68.111565, 305.7851, 61.499996, 286.77686, 62.136795, 231.37422, 158.1942, 233.88428, 143.31818, 217.35536, 133.40082, 214.04958, 131.74792, 205.78511, 113.56611, 203.30577, 112.73966, 195.86775, 101.99586, 196.6942, 101.16941, 202.47932, 66.45867, 202.47932, 62.326443, 203.30577, 60.67355, 197.52065, 61.5, 187.60329, 87.11983, 185.12396, 86.29338, 152.89255, 62.326443, 152.89255)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="MapCollision" unique_id=923043273]
+polygon = PackedVector2Array(139.18594, 283.47107, 139.18594, 285.9504, 60.67355, 285.9504, 59.847107, 248.76031, 139.18594, 249.58676, 140.01239, 254.54544, 136.7066, 255.37189, 80.508255, 263.63635, 79.68181, 282.64462, 90.42561, 282.64462)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="MapCollision" unique_id=1539990469]
+position = Vector2(278.85538, 1.6528925)
+polygon = PackedVector2Array(131.40494, 285.12396, 60.67355, 285.9504, 61.157013, 252.0661, 99.17355, 252.0661, 131.40494, 252.0661)
+
+[node name="Door2" parent="." unique_id=1769571218 instance=ExtResource("11_ayy3o")]
+position = Vector2(697, 78)
+expected_word = "chama"
+title_key = "KEY_DOOR_LV4_TITLE"
+wrong_word_key = "INPUT_DOOR_LV4_TIP"
+success_sound = ExtResource("12_wfafr")
+next_scene_path = "uid://crfbsru7iw83p"
+
+[connection signal="finished" from="AudioAmbience" to="AudioAmbience" method="play"]

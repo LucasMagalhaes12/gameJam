@@ -39,28 +39,162 @@ KEY_SANITY,Sanity,Sanidade
 ,,
 KEY_GAME_OVER,GAME OVER,FIM DE JOGO
 KEY_GAME_OVER_REASON,Your mind succumbed to the darkness.,Sua mente sucumbiu à escuridão.
+KEY_TIP,,A luz iluminará a escuridão.
 KEY_RETRY,Try Again,Tentar Novamente
 KEY_MAIN_MENU,Main Menu,Menu Principal
 ,,
-,,
-,,
-,,
-,,
-KEY_DOOR_INTERACT,,[ E ] Abrir Porta
-INPUT_WORD_PLACEHOLDER,,Digite a palavra passe
-KEY_DOOR_LV1_TITLE,,Qual o seu pecado?
-INPUT_DOOR_LV1_TIP,,O que você fez?
+KEY_DOOR_INTERACT,,[ E ] Responder
+INPUT_WORD_PLACEHOLDER,,Digite a resposta
+KEY_DOOR_LV1_TITLE,,Quando deveria ter seguido em frente?
+INPUT_DOOR_LV1_TIP,,Ele quer o dia e o mês?
+KEY_DOOR_LV4_TITLE,,O que faltou no relacionamento?
+INPUT_DOOR_LV4_TIP,,Algo como fogo?
+KEY_DOOR_LV3_TITLE,,Qual o nome do seu melhor amigo?
+INPUT_DOOR_LV3_TIP,,Amigo?
 ,,
 KEY_PROMPT_INTERACT,[ E ] Take,[ E ] Pegar
 ,,
-KEY_OBJ_SMARTPHONE,,"Que estranho... 14 de outubro de 2021. Por que um celular com a tela trincada estaria jogado num lugar escuro como este? Essas mensagens... o jeito que foram escritas me dá um aperto no peito, como se eu conhecesse exatamente essa sensação. Mas não faz sentido. Parece só uma discussão que saiu do controle... ela estava exagerando nas reações. Às vezes, quando alguém está desesperado para não perder quem ama, acaba dizendo coisas no calor do momento."
-KEY_OBJ_LETTER,,"Deixei minha cópia das chaves em cima da mesa.
+KEY_OBJ_SMARTPHONE,,"[center][b]Celular — 14 de outubro de 2021[/b][/center]
+
+[i]""Que estranho... 14 de outubro de 2021. Por que um celular com a tela trincada estaria jogado num lugar escuro como este? Essas mensagens... o jeito que foram escritas me dá um aperto no peito, como se eu conhecesse exatamente essa sensação. Mas não faz sentido. Parece só uma discussão que saiu do controle... ela estava exagerando nas reações. Às vezes, quando alguém está desesperado para não perder quem ama, acaba dizendo coisas no calor do momento.""[/i]"
+KEY_OBJ_LETTER,,"[center][b]Carta de Término — 12 de agosto de 2021[/b][/center]
+
+[i]“Deixei minha cópia das chaves em cima da mesa.
+
 Eu tentei conversar com você várias vezes nas últimas semanas, mas toda tentativa termina comigo pedindo desculpas por coisas que eu nem fiz. Eu não aguento mais ter que justificar cada minuto do meu dia, cada mensagem no meu celular ou cada pessoa com quem eu converso.
+
 Você diz que isso é cuidado, que é porque me ama demais, mas eu me sinto sufocada e vigiada o tempo inteiro. Isso não é amor — é controle. Eu tenho medo de como você reage quando algo sai do seu plano.
-Por favor, respeite a minha decisão e não me procure mais. Eu preciso seguir a minha vida em paz."
-KEY_OBJ_NEWSPAPPER,,"JOVEM MORRE APÓS QUEDA ACIDENTAL DO TERRAÇO DE EDIFÍCIO
-Ocorrência foi registrada na noite de quinta-feira (14); polícia trata o caso como fatalidade.
+
+Por favor, respeite a minha decisão e não me procure mais. Eu preciso seguir a minha vida em paz.
+[right][b]Gabrielle Foster[/b][/right]”[/i]"
+KEY_OBJ_NEWSPAPPER,,"[center][b]JOVEM MORRE APÓS QUEDA ACIDENTAL DO TERRAÇO DE EDIFÍCIO[/b]
+[i]Ocorrência foi registrada na noite de quinta-feira (14); polícia trata o caso como fatalidade.[/i][/center]
+
 Uma mulher de 26 anos morreu na noite da última quinta-feira (14) após cair do terraço de um edifício residencial. Equipes de resgate chegaram a ser acionadas por moradores, mas a vítima não resistiu aos ferimentos.
+
 De acordo com o depoimento do ex-namorado da vítima, única testemunha presente no local no momento do ocorrido, os dois haviam se encontrado para conversar sobre o fim recente do relacionamento. Segundo o relato prestado às autoridades, a jovem ficou bastante alterada durante o diálogo, aproximou-se da mureta de proteção e acabou perdendo o equilíbrio sozinha.
+
 A perícia inicial não identificou sinais de luta corporal no terraço, e o caso foi registrado preliminarmente como morte acidental."
-KEY_OBJ_PHOTO,,"Ela nem esperou direito... Olha esse sorriso. Como alguém consegue virar a página desse jeito tão rápido, como se o que a gente viveu nunca tivesse existido? Talvez ela tenha provocado tudo isso desde o começo, só para me ver perder o chão."
+KEY_OBJ_PHOTO,,"[center][b]Fotografia — 28 de setembro de 2021[/b][/center]
+
+[i]""Ela nem esperou direito... Olha esse sorriso. Como alguém consegue virar a página desse jeito tão rápido, como se o que a gente viveu nunca tivesse existido? Talvez ela tenha provocado tudo isso desde o começo, só para me ver perder o chão.""[/i]"
+KEY_OBJ_RECORDER,,"[center][b][i]Transcrição da Gravação - Fita 04 (Wilker Clarke)[/i][/b][/center]
+
+[i]O áudio é ambiente, com um pouco de chiado. As vozes sobrepõem-se ligeiramente no início.[/i]
+
+[color=yellow][b][Wilker Clarke]:[/b][/color] ""[...] por favor, escuta, eu sei que não foi acidente. Você disse que ela estava fugindo de você no terraço. Fugindo! Isso muda tudo, Luke Maggs! Você a intimidou.""
+
+[color=cyan][b][Luke Maggs:][/b][/color] ""Eu não sei do que você tá falando. Você tá delirando. Nós conversamos e ela escorregou. Para com isso.""
+
+[color=yellow][b][Wilker Clarke]:[/b][/color] ""Não, eu não vou parar. Eu vi o jeito que você falava dela nas últimas semanas. Você estava obcecado, não aceitava o fora. Você a empurrou e mentiu pra polícia. Eu vou lá agora, vou contar o que você me disse, você vai assumir essa culpa.""
+
+[color=cyan][b][Luke Maggs:][/b][/color] ""Cala a boca! Você não vai arruinar minha vida. Se você abrir essa boca, você vai se arrepender.""
+
+[i][b]Som de um baque surdo, o gravador é derrubado abruptamente, a fita arranha e a gravação para.[/b][/i]
+
+[center][b][color=red]FIM DA GRAVAÇÃO[/color][/b][/center]"
+KEY_OBJ_BOARD,,"[center][b]Quadro de Investigação — Wilker Clarke[/b][/center]
+
+[color=yellow][b]Bloco de Notas:[/b][/color]
+[b]3 de Outubro de 2022[/b]
+""Tomei coragem e fui falar com ele sobre aquela noite. Ele deixou escapar um detalhe que não bate com a história original.
+
+Ele disse: 'Ela tentou fugir de mim, mas se desequilibrou.'
+
+Fugir?! Por que ela fugiria se era só uma conversa? Ele a estava acuando? A versão oficial dizia que eles estavam parados discutindo, lado a lado. Ele mentiu para a polícia e para mim. Ele a empurrou.
+
+Tenho que confrontá-lo. A verdade vai sair."""
+KEY_OBJ_KEY,,"[center][b]Evidência — Cópia da Chave do Terraço[/b][/center]
+
+[i]Uma chave de metal comum, presa a um chaveiro de plástico vermelho gasto.[/i]
+
+[i]""Essa chave... ele fez uma cópia? Ele foi lá? Ele não tinha o direito. Ele invadiu minha privacidade, minha vida, tudo. Ele não ia 'provar mentira' nenhuma, ele só queria me ver cair. Essa chave é a prova de que ele estava planejando me incriminar, me destruir. Ele estava obcecado comigo, não o contrário.""[/i]"
+KEY_OBJ_RING,,"[center][b]Aliança de Casamento — Letty Collins[/b][/center]
+
+[i]Uma aliança dourada com marcas de fuligem nas bordas. Na parte interna, o nome """"Letty Collins"""" está gravado em letra cursiva.[/i]
+
+[i]""""Por que isso ainda está brilhando no meio de tanta cinza? Eu prometi cuidar dela naquele altar, e eu tentei... eu juro que tentei. Mas ela estava sempre infeliz, sempre cobrando uma vida que eu não conseguia dar. Quando o fogo começou, não havia mais nada que eu pudesse fazer lá dentro. Ela descansou, e eu finalmente pude respirar. Guardar essa aliança é o mínimo que um marido de luto faria.""""[/i]"""
+KEY_OBJ_DIARY,,"[center][b]Diário de Luke Maggs — Maio de 2023[/b][/center]
+
+[color=yellow][b]12/05/23[/b][/color]
+""""O jantar foi insuportável. Ela não para de falar sobre o futuro. Que futuro?""""
+
+[color=yellow][b]18/05/23[/b][/color]
+""""Sinto que estou sufocando. O sorriso dela me irrita.""""
+
+[color=yellow][b]24/05/23[/b][/color]
+""""Eu não aguento mais essa farsa. O casamento é uma prisão. Todos acham que somos o casal perfeito, mas eu me sinto morto por dentro. Eu preciso sair daqui. Eu não a amo mais, e nunca mais a amarei. É um desperdício de vida.""""
+
+[i]""""Qualquer pessoa escreve coisas duras quando está exausta... Todo casamento tem fases difíceis. Eu só estava desabafando no papel para não descontar nela. Ter escrito aquilo não significa que eu queria vê-la morta.""""[/i]"""
+KEY_OBJ_SONIFER,,"[center][b]Evidência — Frasco de Sonífero[/b][/center]
+
+[i]Um frasco de prescrição médica, vazio e sem a tampa, encontrado escondido.[/i]
+
+[color=yellow][b]Rótulo Parcial:[/b][/color]
+""Paciente: Letty Collins
+Data da Prescrição: Julho de 2023
+Uso: Conforme necessário para insônia severa.""
+
+[b]Estado do Objeto:[/b] O frasco está vazio e a tampa de segurança de rosca foi forçada, indicando que o conteúdo foi retirado rapidamente e de uma só vez, ou em doses acumuladas.
+
+[b]Observação Pericial:[/b] A quantidade prescrita cobriria um mês de uso. O frasco foi encontrado vazio poucos dias após a compra.
+
+[i]""Ela tinha problemas para dormir, todo mundo sabia disso. Ela mesma pediu a receita para o médico. Se ela tomou tudo de uma vez naquela noite, foi por desespero ou acidente, não porque eu a forcei. Eu não tinha nada a ver com isso. Ela estava instável. Eu só estava tentando ajudar quando guardava o frasco, mas ela nunca me ouvia. Esse frasco prova que ela estava tomando a medicação, não que eu a droguei.""[/i]"
+KEY_OBJ_REPORT,,"[center][b]Relatório de Investigação — Incêndio Residencial[/b][/center]
+
+[i]Processo Nº 094/2022 | Vítima: Letty Collins | Local: Residência do casal | Data: 12/06/22[/i]
+
+[color=yellow][b]Conclusão Pericial:[/b][/color]
+""O incêndio teve início na sala de estar. Foram encontrados vestígios de acelerante (querosene) em dois pontos distintos. A propagação foi rápida. Notável a ausência de sinais de tentativa de fuga ou defesa por parte da vítima antes da inalação de fumaça. O sistema elétrico estava intacto. A ausência do cônjuge (Luke Maggs) no local no início do fogo corrobora a versão de saída antecipada. Suspeita de ação provocada.""
+
+[i]""Querosene em dois pontos... um laudo sempre encontra algum jeito de complicar o que já é difícil de engolir. A casa era antiga, a madeira seca pega fogo num instante, e eu saí antes porque tinha um compromisso urgente que não podia adiar. Se ela não acordou a tempo, foi por causa do sono pesado ou dos remédios que ela mesma tomava — não porque eu quis machucá-la. Eu nunca faria isso com a minha esposa.""[/i]"
+KEY_END,,"[center][font_size=20][b]GUILTY AS SIN[/b][/font_size][/center]
+
+[center][font_size=16][i]A culpa não espera perdão quando você se recusa a admiti-la.[/i][/font_size][/center]
+
+[center][b][color=red]FIM[/color][/b][/center]"
+KEY_INTRODUCTION,,"[center][font_size=20][b]GUILTY AS SIN[/b][/font_size][/center]
+
+[center][i][font_size=16]Algumas verdades não esperam você estar pronto para ouvi-las.[/font_size][/i][/center]"
+,,
+,,
+,,
+,,
+KEY_CREDITS_SCROLL,,"[center][b][font_size=16]CRÉDITOS[/font_size][/b][/center]
+
+[b][font_size=16]Desenvolvimento[/font_size][/b]
+[font_size=14]Lucas Magalhães[/font_size]
+
+[b][font_size=16]Game Design[/font_size][/b]
+[font_size=14]Luiz Amaral[/font_size]
+
+[b][font_size=16]História e Elementos[/font_size][/b]
+[font_size=14]Vagner Vilck[/font_size]
+
+[b][font_size=16]Artes e História[/font_size][/b]
+[font_size=14]Mary Gabriely[/font_size]
+
+[b][font_size=16]Música[/font_size][/b]
+[font_size=14]Marcio Ferreira — Música do menu, música de cada fase e música final[/font_size]
+
+[b][font_size=16]Arte[/font_size][/b]
+[font_size=14]Google Gemini[/font_size]
+
+[b][font_size=16]Sprite do Jogador[/font_size][/b]
+[font_size=13][url=https://opengameart.org/content/animated-top-down-survivor-player]Animated Top-Down Survivor Player (OpenGameArt)[/url][/font_size]
+
+[b][font_size=16]Efeitos Sonoros (Sound FX)[/font_size][/b]
+[font_size=13]• [url=https://opengameart.org/content/inventory-sound-effects]Inventory Sound Effects[/url]
+• [url=https://opengameart.org/content/3-item-sounds]3 Item Sounds[/url]
+• [url=https://opengameart.org/content/menu-selection-click]Menu Selection Click[/url]
+• [url=https://opengameart.org/content/grass-foot-step-sounds-yo-frankie]Grass Foot Step Sounds (Yo Frankie)[/url]
+• [url=https://opengameart.org/content/ui-sound-effects-library]UI Sound Effects Library[/url]
+• [url=https://opengameart.org/content/jrpg-style-ui-sounds]JRPG Style UI Sounds[/url]
+• [url=https://opengameart.org/content/fireplace-sound-loop]Fireplace Sound Loop[/url]
+• [url=https://opengameart.org/content/background-rumble-noise]Background Rumble Noise[/url]
+• [url=https://opengameart.org/content/rain-and-thunder-loop]Rain and Thunder Loop[/url][/font_size]
+
+[b][font_size=16]Fontes[/font_size][/b]
+[font_size=13]• [url=https://www.1001freefonts.com/pt/nightmare-5.font]Nightmare 5[/url]
+• [url=https://www.1001freefonts.com/pt/damned-deluxe.font]Damned Deluxe[/url]
+• [url=https://www.1001freefonts.com/pt/the-gonjuring.font]The Gonjuring[/url][/font_size]"

@@ -141,6 +141,8 @@ frame_progress = 0.18704906
 offset = Vector2(50, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=890562947]
+position = Vector2(1, 0)
+scale = Vector2(0.865, 0.865)
 shape = SubResource("CapsuleShape2D_4m8ck")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=317301319]

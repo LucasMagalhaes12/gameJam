@@ -15,7 +15,7 @@ func _ready() -> void:
 func _on_retry_pressed() -> void:
 	_disable_buttons()
 	AudioManager.play_click()
-	SceneTransition.change_scene("res://src/levels/level/game.tscn")
+	SceneTransition.change_scene("res://src/levels/level1/level1.tscn")
 
 
 func _on_menu_pressed() -> void:

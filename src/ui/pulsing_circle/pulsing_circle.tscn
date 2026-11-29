@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bmhhun2q8ejpj"]
+
+[ext_resource type="Script" uid="uid://c06h6lwlk78qa" path="res://src/ui/pulsing_circle/pulsing_circle.gd" id="1_ujnxn"]
+
+[node name="PulsingCircle" type="Node2D" unique_id=1540481137]
+script = ExtResource("1_ujnxn")

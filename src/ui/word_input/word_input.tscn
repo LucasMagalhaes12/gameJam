@@ -47,6 +47,7 @@ placeholder_text = "KEY_INPUT_PASSWORD"
 alignment = 1
 max_length = 12
 clear_button_enabled = true
+caret_blink = true
 
 [node name="FeedbackLabel" type="Label" parent="DarkOverlay/CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1995663635]
 layout_mode = 2

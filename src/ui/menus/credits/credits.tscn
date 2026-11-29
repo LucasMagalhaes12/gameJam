@@ -33,10 +33,12 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_bottom = 10
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Background/CenterContainer" unique_id=500110191]
+visible = false
 layout_mode = 2
 theme_override_constants/separation = 6
 
 [node name="Title" type="Label" parent="Background/CenterContainer/VBoxContainer" unique_id=391695092]
+visible = false
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.5882353)
 theme_override_font_sizes/font_size = 12
@@ -44,6 +46,7 @@ text = "KEY_TEAM"
 horizontal_alignment = 1
 
 [node name="Team" type="Label" parent="Background/CenterContainer/VBoxContainer" unique_id=1451358752]
+visible = false
 layout_mode = 2
 theme_override_constants/outline_size = 2
 text = "Lucas Magalhães
@@ -55,6 +58,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Credits" type="Label" parent="Background/CenterContainer/VBoxContainer" unique_id=685104033]
+visible = false
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.5882353)
 theme_override_font_sizes/font_size = 12
@@ -62,8 +66,16 @@ text = "KEY_CREDITS_MENTIONED"
 horizontal_alignment = 1
 
 [node name="Assets" type="Label" parent="Background/CenterContainer/VBoxContainer" unique_id=1265378058]
+visible = false
 layout_mode = 2
 theme_override_constants/outline_size = 2
 text = "Google Gemini [ KEY_IMAGE_GEN ]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Background/CenterContainer" unique_id=1268923452]
+layout_mode = 2
+bbcode_enabled = true
+text = "KEY_CREDITS_SCROLL"
 horizontal_alignment = 1
 vertical_alignment = 1

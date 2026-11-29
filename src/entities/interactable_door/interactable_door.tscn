@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cmsvlnce0jq5c"]
 
 [ext_resource type="Script" uid="uid://dstfr7hqads0s" path="res://src/entities/interactable_door/interactable_door.gd" id="1_ld11e"]
+[ext_resource type="PackedScene" uid="uid://bmhhun2q8ejpj" path="res://src/ui/pulsing_circle/pulsing_circle.tscn" id="2_p7q36"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ab552"]
 radius = 20.0
@@ -25,3 +26,8 @@ theme_override_font_sizes/font_size = 4
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="PulsingCircle" parent="." unique_id=1540481137 instance=ExtResource("2_p7q36")]
+circle_color = Color(0.5803922, 0, 0, 0.84313726)
+base_radius = 2.0
+pulse_amplitude = 1.0

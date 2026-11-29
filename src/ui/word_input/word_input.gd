@@ -4,7 +4,6 @@ signal word_submitted(entered_word: String, is_correct: bool)
 signal closed
 
 @export var expected_word: String = ""
-@export var case_sensitive: bool = false
 @export var title_key: String = ""
 @export var placeholder_key: String = ""
 @export var wrong_word_key: String = ""
@@ -60,20 +59,12 @@ func _notification(what: int) -> void:
 
 
 func _on_text_submitted(new_text: String) -> void:
-	var typed := new_text.strip_edges()
+	var typed := new_text.strip_edges().to_lower()
 	if typed.is_empty():
 		return
 	
-	var target := expected_word.strip_edges()
-	var is_match := false
-	
-	if expected_word.is_empty():
-		# Se nao houver palavra esperada fixa, aceita qualquer palavra enviada
-		is_match = true
-	elif case_sensitive:
-		is_match = typed == target
-	else:
-		is_match = typed.to_lower() == target.to_lower()
+	var target := expected_word.strip_edges().to_lower()
+	var is_match := target.is_empty() or typed == target
 	
 	word_submitted.emit(typed, is_match)
 	

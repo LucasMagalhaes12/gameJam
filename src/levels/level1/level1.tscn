@@ -13,11 +13,25 @@
 [ext_resource type="PackedScene" uid="uid://cmsvlnce0jq5c" path="res://src/entities/interactable_door/interactable_door.tscn" id="9_237ai"]
 [ext_resource type="AudioStream" uid="uid://bqs3sotb7w6th" path="res://assets/sfx/door/Purchase.wav" id="11_7ll4g"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ucufk"]
+size = Vector2(52.375, 37.625)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_0a554"]
+a = Vector2(-82, -75)
+b = Vector2(-79, 1)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_lw7xb"]
+a = Vector2(-83, -39)
+b = Vector2(-46, -40)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_7ll4g"]
+a = Vector2(-70, -24)
+b = Vector2(-71, -65)
+
 [node name="Game" type="Node2D" unique_id=506858452]
 script = ExtResource("1_mlv0t")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=972138686]
-visible = false
 color = Color(0.11735486, 0.11735479, 0.11735483, 1)
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=767936315]
@@ -64,21 +78,60 @@ item_text_key = "KEY_OBJ_PHOTO"
 [node name="AudioAmbience" type="AudioStreamPlayer2D" parent="." unique_id=649882801]
 stream = ExtResource("8_mlv0t")
 autoplay = true
-bus = &"SFX"
+bus = &"Music"
 
 [node name="MapCollision" type="StaticBody2D" parent="." unique_id=932740042]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="MapCollision" unique_id=856288513]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="MapCollision" unique_id=1525178471]
+build_mode = 1
+polygon = PackedVector2Array(218, 352, 218, 419, 243, 420, 277, 476, 379, 532, 549, 529, 736, 406, 737, 393, 755, 370, 789, 371, 811, 269, 799, 242, 745, 215, 755, 205, 743, 183, 752, 169, 736, 150, 707, 149, 710, 125, 690, 133, 700, 100, 704, 88, 713, 72, 773, 31, 755, 10, 683, 55, 659, 51, 652, 40, 618, 41, 608, 56, 579, 89, 525, 73, 503, 77, 486, 80, 461, 115, 435, 135, 425, 150, 442, 160, 437, 182, 448, 186, 449, 200, 433, 198, 396, 212, 375, 217, 364, 223, 350, 222, 283, 239, 271, 250, 260, 248, 245, 263, 225, 316, 222, 343)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="MapCollision" unique_id=558787225]
+polygon = PackedVector2Array(366, 262, 485, 257, 524, 320, 578, 352, 574, 395, 536, 433, 496, 397, 468, 395, 431, 392, 430, 457, 388, 458, 302, 428, 278, 406, 304, 415, 369, 429, 370, 394, 426, 394, 432, 384, 453, 383, 461, 372, 437, 328, 400, 329, 384, 314, 372, 307, 365, 292)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="MapCollision" unique_id=641138902]
+position = Vector2(205, -11)
+polygon = PackedVector2Array(548, 304, 498, 271, 493, 234, 478, 214, 445, 213, 437, 238, 428, 250, 404, 230, 348, 261, 364, 295, 372, 289, 360, 270, 408, 253, 438, 283, 445, 281, 495, 282, 543, 310)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="MapCollision" unique_id=245780691]
+position = Vector2(208, 89)
+polygon = PackedVector2Array(507, 294, 461, 218, 477, 209, 442, 193, 440, 183, 432, 189, 439, 202, 460, 209, 443, 231, 499, 299, 528, 312, 536, 302)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="MapCollision" unique_id=267868002]
+position = Vector2(208, 89)
+polygon = PackedVector2Array(281, 102, 280, 70, 320, 48, 370, 64, 344, 73, 318, 64, 288, 79, 286, 105)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapCollision" unique_id=1935045687]
+position = Vector2(252.8125, 315.375)
+shape = SubResource("RectangleShape2D_ucufk")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="MapCollision" unique_id=816866669]
+position = Vector2(346, 316)
+shape = SubResource("RectangleShape2D_ucufk")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="MapCollision" unique_id=1575741509]
+position = Vector2(572, 474)
+shape = SubResource("SegmentShape2D_0a554")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="MapCollision" unique_id=156043968]
+position = Vector2(538, 515)
+shape = SubResource("SegmentShape2D_lw7xb")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="MapCollision" unique_id=43559840]
+position = Vector2(437, 285)
+shape = SubResource("SegmentShape2D_7ll4g")
 
 [node name="IteractiveDoor" parent="." unique_id=1769571218 instance=ExtResource("9_237ai")]
-position = Vector2(680, 81)
+position = Vector2(741, 37)
+expected_word = "12 de agosto"
 title_key = "KEY_DOOR_LV1_TITLE"
+placeholder_key = "INPUT_WORD_PLACEHOLDER"
 wrong_word_key = "INPUT_DOOR_LV1_TIP"
 success_sound = ExtResource("11_7ll4g")
-next_scene_path = "uid://bj36nj6w28fqr"
+next_scene_path = "uid://cti600nwr4jqq"
 wait_for_sound = true
 
 [node name="Player" parent="." unique_id=832521055 instance=ExtResource("4_wx6lo")]
-position = Vector2(231, 394)
+position = Vector2(242, 381)
 
 [connection signal="finished" from="AudioAmbience" to="AudioAmbience" method="play"]
