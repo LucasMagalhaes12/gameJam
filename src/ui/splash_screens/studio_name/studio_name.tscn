@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://cay5pul0gw5f4"]
 
 [ext_resource type="Script" uid="uid://tddlcf80lq51" path="res://src/ui/splash_screens/studio_name/studio_name.gd" id="1_5hlr5"]
-[ext_resource type="Texture2D" uid="uid://cqo8to1yx3sd2" path="res://assets/sprites/blueberry.png" id="2_fu0mi"]
+[ext_resource type="FontFile" uid="uid://d13ygvvdnekn5" path="res://assets/fonts/nightmare-5/Nightmare 5.ttf" id="2_cp6yq"]
+[ext_resource type="Texture2D" uid="uid://cqo8to1yx3sd2" path="res://assets/sprites/logo/blueberry.png" id="2_fu0mi"]
 [ext_resource type="AudioStream" uid="uid://djlbjbb1vib6q" path="res://assets/sfx/blueberry.wav" id="3_fwhbp"]
 
 [sub_resource type="Animation" id="Animation_u8han"]
@@ -90,8 +91,9 @@ theme_override_constants/separation = 6
 [node name="Label" type="Label" parent="CanvasLayer/CenterContainer/HBoxContainer" unique_id=504986424]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
-theme_override_font_sizes/font_size = 22
-text = "Bluebarry"
+theme_override_fonts/font = ExtResource("2_cp6yq")
+theme_override_font_sizes/font_size = 35
+text = "Blueberry"
 horizontal_alignment = 1
 vertical_alignment = 1
 

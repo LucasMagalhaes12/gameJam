@@ -1,32 +1,44 @@
 [gd_scene format=3 uid="uid://crfbsru7iw83p"]
 
 [ext_resource type="Script" uid="uid://c6pxus7ma6h6u" path="res://src/levels/end/end.gd" id="1_hpobt"]
+[ext_resource type="Texture2D" uid="uid://bsrian8dewcdt" path="res://assets/sprites/end/01.jpeg" id="2_x420c"]
+[ext_resource type="Texture2D" uid="uid://f1aoqug85iyo" path="res://assets/sprites/end/02.jpeg" id="3_qi5ob"]
+[ext_resource type="Texture2D" uid="uid://v47lo4xxyifl" path="res://assets/sprites/end/03.jpeg" id="4_rf1kt"]
+[ext_resource type="Texture2D" uid="uid://bltei2inn6pkd" path="res://assets/sprites/end/04.jpeg" id="5_tq8l5"]
+[ext_resource type="Texture2D" uid="uid://k3m0ppdhvnl" path="res://assets/sprites/end/05.jpeg" id="6_fr3eo"]
 
-[node name="End" type="CanvasLayer" unique_id=2126515313]
+[node name="End" type="Control" unique_id=1169607577]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_hpobt")
+images = Array[Texture2D]([ExtResource("2_x420c"), ExtResource("3_qi5ob"), ExtResource("4_rf1kt"), ExtResource("5_tq8l5"), ExtResource("6_fr3eo")])
+hold_time = 2.5
+loop_images = false
+finish_action = "next_scene"
+next_scene_path = "uid://52myl6y7pc6r"
 
-[node name="DarkOverlay" type="ColorRect" parent="." unique_id=1349310524]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0, 0, 0, 1)
-
-[node name="ItemText" type="RichTextLabel" parent="DarkOverlay" unique_id=572150477]
+[node name="BackImage" type="TextureRect" parent="." unique_id=519301985]
+custom_minimum_size = Vector2(200, 100)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 320.0
+offset_bottom = 180.0
 grow_horizontal = 2
 grow_vertical = 2
-size_flags_horizontal = 3
-theme_override_font_sizes/normal_font_size = 6
-theme_override_font_sizes/bold_font_size = 6
-theme_override_font_sizes/bold_italics_font_size = 6
-theme_override_font_sizes/italics_font_size = 6
-theme_override_font_sizes/mono_font_size = 6
-bbcode_enabled = true
-text = "KEY_END"
-horizontal_alignment = 1
-vertical_alignment = 1
-script = ExtResource("1_hpobt")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FrontImage" type="TextureRect" parent="." unique_id=1312763979]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 320.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5

@@ -108,3 +108,7 @@ vertical_alignment = 1
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=951420158]
 stream = ExtResource("3_2bb2b")
 autoplay = true
+
+[node name="NarrationPlayer" type="AudioStreamPlayer2D" parent="." unique_id=890956723]
+process_mode = 3
+bus = &"SFX"

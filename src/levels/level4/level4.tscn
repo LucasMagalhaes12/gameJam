@@ -85,7 +85,6 @@ autoplay = true
 bus = &"Music"
 
 [node name="MapCollision" type="StaticBody2D" parent="." unique_id=932740042]
-visible = false
 position = Vector2(0.7, -8.385)
 scale = Vector2(1.21, 1.21)
 
@@ -102,7 +101,7 @@ polygon = PackedVector2Array(131.40494, 285.12396, 60.67355, 285.9504, 61.157013
 
 [node name="Door2" parent="." unique_id=1769571218 instance=ExtResource("11_ayy3o")]
 position = Vector2(697, 78)
-expected_word = "chama"
+expected_word = "letty collins"
 title_key = "KEY_DOOR_LV4_TITLE"
 wrong_word_key = "INPUT_DOOR_LV4_TIP"
 success_sound = ExtResource("12_wfafr")

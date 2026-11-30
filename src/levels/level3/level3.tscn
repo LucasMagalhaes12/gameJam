@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://284rqvimuyro" path="res://assets/sprites/objects/recorder.png" id="5_1cpks"]
 [ext_resource type="AudioStream" uid="uid://30ha0nqpqusw" path="res://assets/music/background_ambience.wav" id="5_7tiyk"]
 [ext_resource type="Texture2D" uid="uid://3ikb7uawbw07" path="res://assets/sprites/objects/board.png" id="6_1cpks"]
+[ext_resource type="AudioStream" uid="uid://cq8uqkvfp2osd" path="res://assets/sfx/items/recorder.wav" id="6_oyw1i"]
 [ext_resource type="Texture2D" uid="uid://s5xd1bnopic8" path="res://assets/sprites/objects/key.png" id="7_7tiyk"]
 [ext_resource type="PackedScene" uid="uid://cmsvlnce0jq5c" path="res://src/entities/interactable_door/interactable_door.tscn" id="11_oyw1i"]
 [ext_resource type="AudioStream" uid="uid://bqs3sotb7w6th" path="res://assets/sfx/door/Purchase.wav" id="12_oyw1i"]
@@ -57,6 +58,7 @@ position = Vector2(505, 607)
 world_texture = ExtResource("5_1cpks")
 item_image = ExtResource("5_1cpks")
 item_text_key = "KEY_OBJ_RECORDER"
+narration_audio = ExtResource("6_oyw1i")
 
 [node name="BoardObject" parent="Objects" unique_id=1351618225 instance=ExtResource("4_lobg7")]
 position = Vector2(398, 401)
@@ -123,7 +125,7 @@ polygon = PackedVector2Array(600, -42, 594, -33, 584, -29, 559, -30, 558, -16, 5
 
 [node name="Door2" parent="." unique_id=1769571218 instance=ExtResource("11_oyw1i")]
 position = Vector2(758, 90)
-expected_word = "WILK CLARK"
+expected_word = "Wilker Clarke"
 title_key = "KEY_DOOR_LV3_TITLE"
 wrong_word_key = "INPUT_DOOR_LV3_TIP"
 success_sound = ExtResource("12_oyw1i")

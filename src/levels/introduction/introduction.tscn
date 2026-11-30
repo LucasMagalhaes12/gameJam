@@ -1,38 +1,44 @@
 [gd_scene format=3 uid="uid://delbn1iv5rqim"]
 
 [ext_resource type="Script" uid="uid://140dbxdk2djw" path="res://src/levels/introduction/introduction.gd" id="1_dy40j"]
+[ext_resource type="Texture2D" uid="uid://h4snbilsgpip" path="res://assets/sprites/intro/01.jpeg" id="2_5mi7a"]
+[ext_resource type="Texture2D" uid="uid://c0oinvqceqi6m" path="res://assets/sprites/intro/02.jpeg" id="3_juksd"]
+[ext_resource type="Texture2D" uid="uid://capl22xio4uga" path="res://assets/sprites/intro/03.jpeg" id="4_28ija"]
+[ext_resource type="Texture2D" uid="uid://bne48x8nn6l6n" path="res://assets/sprites/intro/04.jpeg" id="5_5mi7a"]
+[ext_resource type="Texture2D" uid="uid://qbubbhp1ibuh" path="res://assets/sprites/intro/05.png" id="6_2ghke"]
 
-[node name="Introduction" type="Control" unique_id=1984548947]
+[node name="Slideshow" type="Control" unique_id=1984548947]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_dy40j")
+images = Array[Texture2D]([ExtResource("2_5mi7a"), ExtResource("3_juksd"), ExtResource("4_28ija"), ExtResource("5_5mi7a"), ExtResource("6_2ghke")])
+hold_time = 2.5
+loop_images = false
+finish_action = "next_scene"
+next_scene_path = "uid://byn5a5kska5j1"
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2043764013]
-
-[node name="DarkOverlay" type="ColorRect" parent="CanvasLayer" unique_id=1707389204]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0, 0, 0, 1)
-metadata/_edit_use_anchors_ = true
-
-[node name="ItemText" type="RichTextLabel" parent="CanvasLayer/DarkOverlay" unique_id=245132869]
+[node name="BackImage" type="TextureRect" parent="." unique_id=8308317]
+custom_minimum_size = Vector2(200, 100)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 320.0
+offset_bottom = 180.0
 grow_horizontal = 2
 grow_vertical = 2
-size_flags_horizontal = 3
-theme_override_font_sizes/normal_font_size = 6
-theme_override_font_sizes/bold_font_size = 6
-theme_override_font_sizes/bold_italics_font_size = 6
-theme_override_font_sizes/italics_font_size = 6
-theme_override_font_sizes/mono_font_size = 6
-bbcode_enabled = true
-text = "KEY_INTRODUCTION"
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FrontImage" type="TextureRect" parent="." unique_id=440036624]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 320.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5

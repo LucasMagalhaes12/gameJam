@@ -4,6 +4,7 @@
 [ext_resource type="VideoStream" uid="uid://bn0yxrgys602c" path="res://assets/video/menu.ogv" id="2_26ujt"]
 [ext_resource type="Texture2D" uid="uid://dqs5scla0n28i" path="res://assets/sprites/background/background.jpeg" id="2_qw75l"]
 [ext_resource type="AudioStream" uid="uid://djlbjbb1vib6q" path="res://assets/sfx/blueberry.wav" id="3_hjh2c"]
+[ext_resource type="FontFile" uid="uid://dla6cu1j3copn" path="res://assets/fonts/damned-deluxe/Damned.ttf" id="5_8damn"]
 
 [node name="Menu" type="Control" unique_id=1307717951]
 layout_mode = 3
@@ -76,11 +77,12 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -58.0
-offset_right = 58.0
+offset_left = -91.0
+offset_right = 91.0
 offset_bottom = 61.0
 grow_horizontal = 2
+theme_override_fonts/font = ExtResource("5_8damn")
 theme_override_font_sizes/font_size = 20
-text = "GUILT SIN"
+text = "GUILTY AS SIN"
 horizontal_alignment = 1
 vertical_alignment = 1
