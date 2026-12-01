@@ -16,6 +16,7 @@ var _is_running: bool = false
 
 
 func _ready() -> void:
+	AudioManager.play_intro()
 	back_rect.modulate.a = 0.0
 	front_rect.modulate.a = 0.0
 

@@ -12,6 +12,11 @@
 [ext_resource type="PackedScene" uid="uid://uaq062mn5qwu" path="res://src/entities/player/player.tscn" id="9_8ldp0"]
 [ext_resource type="PackedScene" uid="uid://cmsvlnce0jq5c" path="res://src/entities/interactable_door/interactable_door.tscn" id="11_ayy3o"]
 [ext_resource type="AudioStream" uid="uid://bqs3sotb7w6th" path="res://assets/sfx/door/Purchase.wav" id="12_wfafr"]
+[ext_resource type="AudioStream" uid="uid://cn275i484vv6a" path="res://assets/music/4.wav" id="13_6kb1l"]
+[ext_resource type="PackedScene" uid="uid://bd2q33aubof65" path="res://src/ui/pause_menu/pause_menu.tscn" id="14_7kae0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ucufk"]
+size = Vector2(50.413307, 58.67769)
 
 [node name="Game" type="Node2D" unique_id=506858452]
 script = ExtResource("1_n6gbk")
@@ -39,7 +44,7 @@ custom_minimum_size = Vector2(200, 200)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 1894.629
+offset_right = 1892.0
 offset_bottom = 820.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -85,7 +90,7 @@ autoplay = true
 bus = &"Music"
 
 [node name="MapCollision" type="StaticBody2D" parent="." unique_id=932740042]
-position = Vector2(0.7, -8.385)
+position = Vector2(-0.975, -8.125)
 scale = Vector2(1.21, 1.21)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="MapCollision" unique_id=1216468880]
@@ -99,6 +104,10 @@ polygon = PackedVector2Array(139.18594, 283.47107, 139.18594, 285.9504, 60.67355
 position = Vector2(278.85538, 1.6528925)
 polygon = PackedVector2Array(131.40494, 285.12396, 60.67355, 285.9504, 61.157013, 252.0661, 99.17355, 252.0661, 131.40494, 252.0661)
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MapCollision" unique_id=913615162]
+position = Vector2(410.57846, 114.78098)
+shape = SubResource("RectangleShape2D_ucufk")
+
 [node name="Door2" parent="." unique_id=1769571218 instance=ExtResource("11_ayy3o")]
 position = Vector2(697, 78)
 expected_word = "letty collins"
@@ -106,5 +115,11 @@ title_key = "KEY_DOOR_LV4_TITLE"
 wrong_word_key = "INPUT_DOOR_LV4_TIP"
 success_sound = ExtResource("12_wfafr")
 next_scene_path = "uid://crfbsru7iw83p"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1355103741]
+visible = false
+stream = ExtResource("13_6kb1l")
+
+[node name="PauseMenu" parent="." unique_id=1476421584 instance=ExtResource("14_7kae0")]
 
 [connection signal="finished" from="AudioAmbience" to="AudioAmbience" method="play"]

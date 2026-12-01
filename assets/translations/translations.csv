@@ -37,16 +37,21 @@ NOTE_02_CONTENT,Text text text,Texto texto texto
 KEY_BATTERY,Battery,Bateria
 KEY_SANITY,Sanity,Sanidade
 ,,
+,,
+,,
+,,
+KEY_FLASHLIGHT,,Ligar / Desligar Lanterna [ Botão Direito do Mouse ]
+KEY_PAUSE,,PAUSADO
 KEY_GAME_OVER,GAME OVER,FIM DE JOGO
 KEY_GAME_OVER_REASON,Your mind succumbed to the darkness.,Sua mente sucumbiu à escuridão.
 KEY_TIP,,A luz iluminará a escuridão.
 KEY_RETRY,Try Again,Tentar Novamente
 KEY_MAIN_MENU,Main Menu,Menu Principal
-,,
+KEY_BACK_LABEL,,Voltar [ ESC ]
 KEY_DOOR_INTERACT,,[ E ] Responder
-INPUT_WORD_PLACEHOLDER,,Digite a resposta
+KEY_WORD_PLACEHOLDER,,Digite a resposta
 KEY_DOOR_LV1_TITLE,,Quando deveria ter seguido em frente?
-INPUT_DOOR_LV1_TIP,,Ele quer o dia e o mês?
+INPUT_DOOR_LV1_TIP,,[dia] de [nome do mês]
 KEY_DOOR_LV4_TITLE,,Quem você desprezou?
 INPUT_DOOR_LV4_TIP,,humm
 KEY_DOOR_LV3_TITLE,,Qual o nome do seu melhor amigo?
@@ -161,12 +166,13 @@ KEY_INTRODUCTION,,"[center][font_size=20][b]GUILTY AS SIN[/b][/font_size][/cente
 ,,
 ,,
 KEY_CREDITS_SCROLL,,"[center][b][font_size=10]CRÉDITOS[/font_size][/b]
-[font_size=8]
-[b]Desenvolvimento:[/b] Lucas Magalhães
+
+[font_size=8][b]Desenvolvimento:[/b] Lucas Magalhães
 [b]Game Design:[/b] Luiz Amaral
 [b]História e Elementos:[/b] Vagner Vilck
 [b]Artes e História:[/b] Mary Gabriely
 [b]Músicas:[/b] Marcio Ferreira
+[b]Com as vozes de:[/b] Renato Ribeiro [Luke Maggs] | Gustavo Jaime [Wilker Clarke]
 
 [b]Sprite do Jogador:[/b] [url=https://opengameart.org/content/animated-top-down-survivor-player]Animated Top-Down Survivor Player[/url]
 [b]Sound FX:[/b] [url=https://opengameart.org/content/inventory-sound-effects]Inventory[/url] • [url=https://opengameart.org/content/3-item-sounds]3 Item Sounds[/url] • [url=https://opengameart.org/content/menu-selection-click]Menu Click[/url] • [url=https://opengameart.org/content/grass-foot-step-sounds-yo-frankie]Grass Footsteps[/url] • [url=https://opengameart.org/content/ui-sound-effects-library]UI Library[/url] • [url=https://opengameart.org/content/jrpg-style-ui-sounds]JRPG UI[/url] • [url=https://opengameart.org/content/fireplace-sound-loop]Fireplace[/url] • [url=https://opengameart.org/content/background-rumble-noise]Rumble Noise[/url] • [url=https://opengameart.org/content/rain-and-thunder-loop]Rain & Thunder[/url]

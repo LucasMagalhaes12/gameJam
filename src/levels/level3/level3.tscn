@@ -12,6 +12,8 @@
 [ext_resource type="Texture2D" uid="uid://s5xd1bnopic8" path="res://assets/sprites/objects/key.png" id="7_7tiyk"]
 [ext_resource type="PackedScene" uid="uid://cmsvlnce0jq5c" path="res://src/entities/interactable_door/interactable_door.tscn" id="11_oyw1i"]
 [ext_resource type="AudioStream" uid="uid://bqs3sotb7w6th" path="res://assets/sfx/door/Purchase.wav" id="12_oyw1i"]
+[ext_resource type="AudioStream" uid="uid://255iks1s1ujt" path="res://assets/music/3.wav" id="13_qs5rl"]
+[ext_resource type="PackedScene" uid="uid://bd2q33aubof65" path="res://src/ui/pause_menu/pause_menu.tscn" id="14_6o783"]
 
 [node name="Game" type="Node2D" unique_id=506858452]
 script = ExtResource("1_sui43")
@@ -131,5 +133,11 @@ wrong_word_key = "INPUT_DOOR_LV3_TIP"
 success_sound = ExtResource("12_oyw1i")
 next_scene_path = "uid://de1c8xb063io1"
 wait_for_sound = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1091702874]
+stream = ExtResource("13_qs5rl")
+autoplay = true
+
+[node name="PauseMenu" parent="." unique_id=1476421584 instance=ExtResource("14_6o783")]
 
 [connection signal="finished" from="AudioAmbience" to="AudioAmbience" method="play"]

@@ -3,9 +3,10 @@ extends Control
 @export var images: Array[Texture2D] = []
 @export_range(0.2, 30.0, 0.1) var hold_time: float = 3.0
 @export_range(0.05, 5.0, 0.05) var fade_duration: float = 0.8
-@export var loop_images: bool = true
-@export var finish_action: String = "none" # "none", "hide", ou "next_scene"
-@export_file("*.tscn") var next_scene_path: String = ""
+@export var loop_images: bool = false
+@export var finish_action: String = "next_scene" # "none", "hide", ou "next_scene"
+@export_file("*.tscn") var next_scene_path: String = "res://src/levels/level1/level1.tscn"
+@export var allow_keyboard_after_finish: bool = false # deixe false para sair apenas com clique do mouse
 
 @onready var back_rect: TextureRect = $BackImage
 @onready var front_rect: TextureRect = $FrontImage
@@ -13,6 +14,8 @@ extends Control
 var _current_index: int = 0
 var _active_tween: Tween = null
 var _is_running: bool = false
+var _waiting_for_click: bool = false
+var _is_exiting: bool = false
 
 
 func _ready() -> void:
@@ -32,12 +35,17 @@ func start_slideshow() -> void:
 	_kill_tween()
 	_current_index = 0
 	_is_running = true
+	_waiting_for_click = false
+	_is_exiting = false
 
 	front_rect.texture = images[0]
 	front_rect.modulate.a = 1.0
 	back_rect.modulate.a = 0.0
 
-	_schedule_next()
+	if images.size() == 1 and not loop_images:
+		_schedule_finish_wait()
+	else:
+		_schedule_next()
 
 
 func _schedule_next() -> void:
@@ -48,6 +56,13 @@ func _schedule_next() -> void:
 	_active_tween = create_tween()
 	_active_tween.tween_interval(hold_time)
 	_active_tween.tween_callback(_step_next_image)
+
+
+func _schedule_finish_wait() -> void:
+	_kill_tween()
+	_active_tween = create_tween()
+	_active_tween.tween_interval(hold_time)
+	_active_tween.tween_callback(_on_finished)
 
 
 func _step_next_image() -> void:
@@ -71,7 +86,6 @@ func _transition_to(next_texture: Texture2D, next_index: int) -> void:
 		_schedule_next()
 		return
 
-	# Coloca a proxima imagem atras e faz o fade-out da atual para revelar com suavidade
 	back_rect.texture = next_texture
 	back_rect.modulate.a = 1.0
 
@@ -93,36 +107,33 @@ func _finish_transition(next_texture: Texture2D, next_index: int) -> void:
 
 func _on_finished() -> void:
 	_is_running = false
+	_waiting_for_click = true
+
+
+func _input(event: InputEvent) -> void:
+	if not _waiting_for_click or _is_exiting:
+		return
+
+	var is_mouse_click: bool = event is InputEventMouseButton and event.is_pressed() and event.button_index == MOUSE_BUTTON_LEFT
+	var is_key_press: bool = allow_keyboard_after_finish and event is InputEventKey and event.is_pressed() and not event.is_echo()
+
+	if is_mouse_click or is_key_press:
+		_execute_finish_action()
+
+
+func _execute_finish_action() -> void:
+	_is_exiting = true
+	_waiting_for_click = false
+
 	match finish_action:
 		"hide":
 			visible = false
 		"next_scene":
 			if not next_scene_path.is_empty():
-				get_tree().change_scene_to_file(next_scene_path)
+				SceneTransition.change_scene(next_scene_path)
 
 
 func _kill_tween() -> void:
 	if _active_tween != null and _active_tween.is_valid():
 		_active_tween.kill()
 		_active_tween = null
-
-
-
-
-
-
-
-
-#func _ready() -> void:
-	#pass
-#
-#func _input(event: InputEvent) -> void:
-	#if event is InputEventKey or event is InputEventMouseButton:
-		#if event.is_pressed() and not event.is_echo():
-			#_go_to_next_scene()
-#
-#
-#func _go_to_next_scene() -> void:
-	#set_process_input(false)
-	#SceneTransition.change_scene("res://src/levels/level1/level1.tscn")
-	##get_tree().change_scene_to_file("res://src/levels/level_1.tscn")

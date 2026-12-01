@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bh8wqh22cyw8n" path="res://src/ui/menus/main_menu/main_menu.gd" id="1_upctu"]
 [ext_resource type="VideoStream" uid="uid://bn0yxrgys602c" path="res://assets/video/menu.ogv" id="2_26ujt"]
 [ext_resource type="Texture2D" uid="uid://dqs5scla0n28i" path="res://assets/sprites/background/background.jpeg" id="2_qw75l"]
-[ext_resource type="AudioStream" uid="uid://djlbjbb1vib6q" path="res://assets/sfx/blueberry.wav" id="3_hjh2c"]
+[ext_resource type="AudioStream" uid="uid://cf0ctyv7w82no" path="res://assets/music/intro.wav" id="4_8damn"]
 [ext_resource type="FontFile" uid="uid://dla6cu1j3copn" path="res://assets/fonts/damned-deluxe/Damned.ttf" id="5_8damn"]
 
 [node name="Menu" type="Control" unique_id=1307717951]
@@ -70,7 +70,8 @@ layout_mode = 2
 text = "KEY_EXIT"
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1409779635]
-stream = ExtResource("3_hjh2c")
+stream = ExtResource("4_8damn")
+autoplay = true
 
 [node name="Label" type="Label" parent="." unique_id=1965500700]
 layout_mode = 1

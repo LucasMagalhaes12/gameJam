@@ -6,25 +6,25 @@
 [ext_resource type="Texture2D" uid="uid://v47lo4xxyifl" path="res://assets/sprites/end/03.jpeg" id="4_rf1kt"]
 [ext_resource type="Texture2D" uid="uid://bltei2inn6pkd" path="res://assets/sprites/end/04.jpeg" id="5_tq8l5"]
 [ext_resource type="Texture2D" uid="uid://k3m0ppdhvnl" path="res://assets/sprites/end/05.jpeg" id="6_fr3eo"]
+[ext_resource type="Texture2D" uid="uid://8fuo8tl5sijl" path="res://assets/sprites/end/006.jpeg" id="7_qi5ob"]
 
 [node name="End" type="Control" unique_id=1169607577]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_hpobt")
-images = Array[Texture2D]([ExtResource("2_x420c"), ExtResource("3_qi5ob"), ExtResource("4_rf1kt"), ExtResource("5_tq8l5"), ExtResource("6_fr3eo")])
+images = Array[Texture2D]([ExtResource("2_x420c"), ExtResource("3_qi5ob"), ExtResource("4_rf1kt"), ExtResource("5_tq8l5"), ExtResource("6_fr3eo"), ExtResource("7_qi5ob")])
 hold_time = 2.5
-loop_images = false
-finish_action = "next_scene"
 next_scene_path = "uid://52myl6y7pc6r"
 
 [node name="BackImage" type="TextureRect" parent="." unique_id=519301985]
-custom_minimum_size = Vector2(200, 100)
+custom_minimum_size = Vector2(300, 100)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 320.0
-offset_bottom = 180.0
+offset_top = -1.0
+offset_right = 325.0
+offset_bottom = 182.0
 grow_horizontal = 2
 grow_vertical = 2
 expand_mode = 1
@@ -36,8 +36,9 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 320.0
-offset_bottom = 180.0
+offset_top = -1.0
+offset_right = 325.0
+offset_bottom = 182.0
 grow_horizontal = 2
 grow_vertical = 2
 expand_mode = 1

@@ -4,6 +4,7 @@ extends Node2D
 @onready var camera: Camera2D = $Player/Camera2D
 
 func _ready() -> void:
+	AudioManager.play_end()
 	var limites := mapa.get_rect()
 	camera.limit_left = int(limites.position.x)
 	camera.limit_top = int(limites.position.y)

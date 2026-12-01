@@ -29,7 +29,7 @@ _data = {
 &"breath_label": SubResource("Animation_wp6ul")
 }
 
-[node name="ItemViewer" type="CanvasLayer" unique_id=731844697]
+[node name="ItemViewer" type="CanvasLayer" unique_id=731844697 groups=["modal_uis"]]
 layer = 10
 script = ExtResource("1_2nvfd")
 
